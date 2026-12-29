@@ -31,8 +31,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/act1labs/yanklog-linux.git
-        tag: v2.7.0
-        commit: 80187d2b6c889fa155dc30e7c2bd5c71ba1eb318
+        tag: v2.8.0
+        commit: 6ab0440dd87c9c03fcdceb6189dbc6627c079c5c
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
