@@ -25,14 +25,14 @@ modules:
         flatpak --bin yanklog
       - install -Dm755 target/release/yanklog /app/bin/yanklog
       - install -Dm644 packaging/flatpak/com.yanklog.YankLog.desktop /app/share/applications/com.yanklog.YankLog.desktop
-      - install -Dm644 assets/logo.svg /app/share/icons/hicolor/scalable/apps/com.yanklog.YankLog.svg
+      - install -Dm644 packaging/flatpak/com.yanklog.YankLog.svg /app/share/icons/hicolor/scalable/apps/com.yanklog.YankLog.svg
       - install -Dm644 packaging/flatpak/com.yanklog.YankLog.metainfo.xml /app/share/metainfo/com.yanklog.YankLog.metainfo.xml
       - install -Dm644 LICENSES/MIT.txt /app/share/licenses/com.yanklog.YankLog/MIT.txt
     sources:
       - type: git
         url: https://github.com/act1labs/yanklog-linux.git
-        tag: v2.8.0
-        commit: 6ab0440dd87c9c03fcdceb6189dbc6627c079c5c
+        tag: v2.8.1
+        commit: e912efc57f9f1321b5c8baaaa5a5af8e2d69a482
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
